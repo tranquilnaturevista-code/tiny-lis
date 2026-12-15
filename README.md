@@ -1,0 +1,5 @@
+# Tiny LIS
+[![Tiny LIS](https://make.fun/badge/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817.svg)](https://make.fun/bounty/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817)
+[![Rank](https://make.fun/badge/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817/tranquilnaturevista-code/tiny-lis/rank.svg)](https://make.fun/bounty/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817)
+[![Reward](https://make.fun/badge/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817/tranquilnaturevista-code/tiny-lis/reward.svg)](https://make.fun/bounty/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817)
+[make.fun bounty](https://make.fun/bounty/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817): `python3 main.py` reads `/input/<id>.in`, writes LIS lengths to `/output/<id>.out`.
